@@ -69,6 +69,7 @@ Widget build(BuildContext context) {
     ),
     // add this code
     localizationsDelegates: AppLocalizations.localizationsDelegates,
+    // add this code
     supportedLocales: const [
       Locale('en'), // English
       Locale('el'), // Greek
