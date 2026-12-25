@@ -29,7 +29,7 @@ dependencies:
     sdk: flutter
   flutter_localizations: # add this line
     sdk: flutter # add this line
-  intl: ^0.20.2 # add this line
+  intl: ^0.20.3 # add this line
 
   # Other Code Here
 
@@ -68,12 +68,7 @@ Widget build(BuildContext context) {
       useMaterial3: true,
     ),
     // add this code
-    localizationsDelegates: const [
-      AppLocalizations.delegate,
-      GlobalMaterialLocalizations.delegate,
-      GlobalWidgetsLocalizations.delegate,
-      GlobalCupertinoLocalizations.delegate,
-    ],
+    localizationsDelegates: AppLocalizations.localizationsDelegates,
     // add this code
     supportedLocales: const [
       Locale('en'), // English
@@ -98,9 +93,9 @@ AppLocalizations.of(context)!.helloWorld
 
 ## 🔧 Versioning
 
-- **Flutter SDK:** **3.44.4**
-- **Dart Version:** **3.11.1**
-- **Intl Package:** **^0.20.2**
+- **Flutter SDK:** **3.50.4**
+- **Dart Version:** **3.14.4**
+- **Intl Package:** **^0.20.3**
 
 ## 📚 References & Tutorials
 
