@@ -29,7 +29,7 @@ dependencies:
     sdk: flutter
   flutter_localizations: # add this line
     sdk: flutter # add this line
-  intl: ^0.20.2 # add this line
+  intl: ^0.20.3 # add this line
 
   # Other Code Here
 
@@ -68,13 +68,7 @@ Widget build(BuildContext context) {
       useMaterial3: true,
     ),
     // add this code
-    localizationsDelegates: const [
-      AppLocalizations.delegate,
-      GlobalMaterialLocalizations.delegate,
-      GlobalWidgetsLocalizations.delegate,
-      GlobalCupertinoLocalizations.delegate,
-    ],
-    // add this code
+    localizationsDelegates: AppLocalizations.localizationsDelegates,
     supportedLocales: const [
       Locale('en'), // English
       Locale('el'), // Greek
