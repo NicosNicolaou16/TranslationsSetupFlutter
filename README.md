@@ -100,7 +100,7 @@ AppLocalizations.of(context)!.helloWorld
 
 - **Flutter SDK:** **3.50.4**
 - **Dart Version:** **3.14.4**
-- **Intl Package:** **^0.20.2**
+- **Intl Package:** **^0.20.3**
 
 ## 📚 References & Tutorials
 
